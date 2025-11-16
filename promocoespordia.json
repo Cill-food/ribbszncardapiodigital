@@ -1,0 +1,337 @@
+{
+  "0": [
+    {
+      "id": "promo_domingo_1ribbs_triplo",
+      "name": "1 Ribbs Triplo - Promo",
+      "price": 28,
+      "category": "Promoções",
+      "image": "imgs/rtriplo.webp",
+      "subItems": ["ribbs_triplo"]
+    },
+    {
+      "id": "promo_domingo_2duplos_clone",
+      "name": "2 Smash Duplos (Clone) - Promo",
+      "price": 30,
+      "category": "Promoções",
+      "image": "imgs/clone.webp",
+      "subItems": ["smash_duplo", "smash_duplo"]
+    },
+    {
+      "id": "promo_domingo_3duplos",
+      "name": "3 Smash Duplos - Promo",
+      "price": 45,
+      "category": "Promoções",
+      "image": "imgs/3duplos.webp",
+      "subItems": ["smash_duplo", "smash_duplo", "smash_duplo"]
+    },
+    {
+      "id": "promo_domingo_1simples1duplo",
+      "name": "1 Simples + 1 Duplo - Promo",
+      "price": 25,
+      "category": "Promoções",
+      "image": "imgs/simplesduplo.webp",
+      "subItems": ["smash_simples", "smash_duplo"]
+    },
+    {
+      "id": "promo_domingo_4duplos1batatag",
+      "name": "4 Duplos + 1 Batata G - Combo Plus",
+      "price": 75,
+      "category": "Promoções",
+      "image": "imgs/comboplus.webp",
+      "subItems": [
+        "smash_duplo",
+        "smash_duplo",
+        "smash_duplo",
+        "smash_duplo",
+        "batata_g"
+      ]
+    },
+    {
+      "id": "promo_domingo_3simples",
+      "name": "3 Smash Simples - Promo",
+      "price": 30,
+      "category": "Promoções",
+      "image": "imgs/3sms.webp",
+      "subItems": ["smash_simples", "smash_simples", "smash_simples"]
+    },
+    {
+      "id": "promo_domingo_1cremoso",
+      "name": "1 Cremoso - Promo",
+      "price": 15,
+      "category": "Promoções",
+      "image": "imgs/cc.webp",
+      "subItems": ["cremoso_simples"]
+    },
+    {
+      "id": "promo_domingo_1batatag",
+      "name": "1 Batata G - Promo",
+      "price": 16,
+      "category": "Promoções",
+      "image": "imgs/batatag.webp",
+      "subItems": ["batata_g"]
+    }
+  ],
+  "1": [
+    {
+      "id": "promo_segunda_1simples1duplo",
+      "name": "1 Smash Simples + 1 Duplo - Promo",
+      "price": 25,
+      "category": "Promoções",
+      "image": "imgs/simplesduplo.webp",
+      "subItems": ["smash_simples", "smash_duplo"]
+    },
+    {
+      "id": "promo_segunda_2duplos_clone",
+      "name": "2 Smash Duplos (Clone) - Promo",
+      "price": 30,
+      "category": "Promoções",
+      "image": "imgs/clone.webp",
+      "subItems": ["smash_duplo", "smash_duplo"]
+    },
+    {
+      "id": "promo_segunda_3duplos",
+      "name": "3 Smash Duplos - Promo",
+      "price": 45,
+      "category": "Promoções",
+      "image": "imgs/3duplos.webp",
+      "subItems": ["smash_duplo", "smash_duplo", "smash_duplo"]
+    },
+    {
+      "id": "promo_segunda_1ribbs_tradi",
+      "name": "1 Ribbs Tradi (Costela Bovina) - Promo",
+      "price": 14,
+      "category": "Promoções",
+      "image": "imgs/ribbstradi.webp",
+      "subItems": ["ribbs_simples"]
+    },
+    {
+      "id": "promo_segunda_4duplos1batatag",
+      "name": "4 Duplos + 1 Batata G - Combo Plus",
+      "price": 75,
+      "category": "Promoções",
+      "image": "imgs/comboplus.webp",
+      "subItems": [
+        "smash_duplo",
+        "smash_duplo",
+        "smash_duplo",
+        "smash_duplo",
+        "batata_g"
+      ]
+    },
+    {
+      "id": "promo_segunda_1cremoso",
+      "name": "1 Cremoso - Promo",
+      "price": 15,
+      "category": "Promoções",
+      "image": "imgs/cc.webp",
+      "subItems": ["cremoso_simples"]
+    }
+  ],
+  "2": [],
+  "3": [
+    {
+      "id": "promo_quarta_1eggy",
+      "name": "1 Eggy Burguer - Promo",
+      "price": 13,
+      "category": "Promoções",
+      "image": "imgs/eggy.webp",
+      "subItems": ["eggy_simples"]
+    },
+    {
+      "id": "promo_quarta_2duplos_clone",
+      "name": "2 Smash Duplos (Clone) - Promo",
+      "price": 30,
+      "category": "Promoções",
+      "image": "imgs/clone.webp",
+      "subItems": ["smash_duplo", "smash_duplo"]
+    },
+    {
+      "id": "promo_quarta_1ribbs_triplo",
+      "name": "1 Ribbs Triplo - Promo",
+      "price": 28,
+      "category": "Promoções",
+      "image": "imgs/rtriplo.webp",
+      "subItems": ["ribbs_triplo"]
+    },
+    {
+      "id": "promo_quarta_1cremoso",
+      "name": "1 Cremoso - Promo",
+      "price": 15,
+      "category": "Promoções",
+      "image": "imgs/cc.webp",
+      "subItems": ["cremoso_simples"]
+    },
+    {
+      "id": "promo_quarta_2duplos1simples",
+      "name": "2 Duplos + 1 Simples - Promo",
+      "price": 40,
+      "category": "Promoções",
+      "image": "imgs/simples2duplos.webp",
+      "subItems": ["smash_duplo", "smash_duplo", "smash_simples"]
+    },
+    {
+      "id": "promo_quarta_3duplos",
+      "name": "3 Smash Duplos - Promo",
+      "price": 45,
+      "category": "Promoções",
+      "image": "imgs/3duplos.webp",
+      "subItems": ["smash_duplo", "smash_duplo", "smash_duplo"]
+    }
+  ],
+  "4": [
+    {
+      "id": "promo_quinta_1ribbs_tradi",
+      "name": "1 Ribbs Tradi - Promo",
+      "price": 14,
+      "category": "Promoções",
+      "image": "imgs/ribbstradi.webp",
+      "subItems": ["ribbs_simples"]
+    },
+    {
+      "id": "promo_quinta_2duplos_clone",
+      "name": "2 Smash Duplos (Clone) - Promo",
+      "price": 30,
+      "category": "Promoções",
+      "image": "imgs/clone.webp",
+      "subItems": ["smash_duplo", "smash_duplo"]
+    },
+    {
+      "id": "promo_quinta_1ribbs_duplo",
+      "name": "1 Ribbs Duplo - Promo",
+      "price": 18,
+      "category": "Promoções",
+      "image": "imgs/ribbsduplo.webp",
+      "subItems": ["ribbs_duplo"]
+    },
+    {
+      "id": "promo_quinta_1cremoso_duplo",
+      "name": "1 Cremoso Duplo - Promo",
+      "price": 20,
+      "category": "Promoções",
+      "image": "imgs/promo.webp",
+      "subItems": ["cremoso_duplo"]
+    },
+    {
+      "id": "promo_quinta_3duplos",
+      "name": "3 Smash Duplos - Promo",
+      "price": 45,
+      "category": "Promoções",
+      "image": "imgs/3duplos.webp",
+      "subItems": ["smash_duplo", "smash_duplo", "smash_duplo"]
+    },
+    {
+      "id": "promo_quinta_1batatag",
+      "name": "1 Batata G - Promo",
+      "price": 16,
+      "category": "Promoções",
+      "image": "imgs/batatag.webp",
+      "subItems": ["batata_g"]
+    }
+  ],
+  "5": [
+    {
+      "id": "promo_sexta_1cheese_duplo",
+      "name": "1 Cheese Duplo - Promo",
+      "price": 18,
+      "category": "Promoções",
+      "image": "imgs/cheese.webp",
+      "subItems": ["cheese_duplo"]
+    },
+    {
+      "id": "promo_sexta_2duplos_clone",
+      "name": "2 Smash Duplos (Clone) - Promo",
+      "price": 30,
+      "category": "Promoções",
+      "image": "imgs/clone.webp",
+      "subItems": ["smash_duplo", "smash_duplo"]
+    },
+    {
+      "id": "promo_sexta_1ribbs_triplo",
+      "name": "1 Ribbs Triplo - Promo",
+      "price": 28,
+      "category": "Promoções",
+      "image": "imgs/rtriplo.webp",
+      "subItems": ["ribbs_triplo"]
+    },
+    {
+      "id": "promo_sexta_1cremoso",
+      "name": "1 Cremoso - Promo",
+      "price": 15,
+      "category": "Promoções",
+      "image": "imgs/cc.webp",
+      "subItems": ["cremoso_simples"]
+    },
+    {
+      "id": "promo_sexta_3duplos",
+      "name": "3 Smash Duplos - Promo",
+      "price": 45,
+      "category": "Promoções",
+      "image": "imgs/3duplos.webp",
+      "subItems": ["smash_duplo", "smash_duplo", "smash_duplo"]
+    },
+    {
+      "id": "promo_sexta_1simples1duplo",
+      "name": "1 Simples + 1 Duplo - Promo",
+      "price": 25,
+      "category": "Promoções",
+      "image": "imgs/simplesduplo.webp",
+      "subItems": ["smash_simples", "smash_duplo"]
+    }
+  ],
+  "6": [
+    {
+      "id": "promo_sabado_1ribbs_tradi",
+      "name": "1 Ribbs Tradi - Promo",
+      "price": 14,
+      "category": "Promoções",
+      "image": "imgs/ribbstradi.webp",
+      "subItems": ["ribbs_simples"]
+    },
+    {
+      "id": "promo_sabado_2duplos_clone",
+      "name": "2 Smash Duplos (Clone) - Promo",
+      "price": 30,
+      "category": "Promoções",
+      "image": "imgs/clone.webp",
+      "subItems": ["smash_duplo", "smash_duplo"]
+    },
+    {
+      "id": "promo_sabado_1ribbs_triplo",
+      "name": "1 Ribbs Triplo - Promo",
+      "price": 28,
+      "category": "Promoções",
+      "image": "imgs/rtriplo.webp",
+      "subItems": ["ribbs_triplo"]
+    },
+    {
+      "id": "promo_sabado_1cremoso_duplo",
+      "name": "1 Cremoso Duplo - Promo",
+      "price": 20,
+      "category": "Promoções",
+      "image": "imgs/cc.webp",
+      "subItems": ["cremoso_duplo"]
+    },
+    {
+      "id": "promo_sabado_3duplos",
+      "name": "3 Smash Duplos - Promo",
+      "price": 45,
+      "category": "Promoções",
+      "image": "imgs/3duplos.webp",
+      "subItems": ["smash_duplo", "smash_duplo", "smash_duplo"]
+    },
+    {
+      "id": "promo_sabado_4duplos1batatag",
+      "name": "4 Duplos + 1 Batata G - Combo Plus",
+      "price": 75,
+      "category": "Promoções",
+      "image": "imgs/comboplus.webp",
+      "subItems": [
+        "smash_duplo",
+        "smash_duplo",
+        "smash_duplo",
+        "smash_duplo",
+        "batata_g"
+      ]
+    }
+  ]
+}

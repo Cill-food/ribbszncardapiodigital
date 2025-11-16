@@ -1,0 +1,304 @@
+[
+  {
+    "id": "beirute_frango",
+    "name": "Beirute de Frango",
+    "price": 20,
+    "category": "Beirutes",
+    "image": "imgs/beirute.png"
+  },
+  {
+    "id": "beirute_calabresa",
+    "name": "Beirute de Calabresa",
+    "price": 20,
+    "category": "Beirutes",
+    "image": "imgs/beirute.png"
+  },
+
+  {
+    "id": "smash_simples",
+    "name": "Smash Simples",
+    "price": 12,
+    "category": "Artesanais",
+    "image": "imgs/3sms.webp"
+  },
+  {
+    "id": "smash_duplo",
+    "name": "Smash Duplo",
+    "price": 18,
+    "category": "Artesanais",
+    "image": "imgs/smashduplo.webp"
+  },
+  {
+    "id": "smash_triplo",
+    "name": "Smash Triplo",
+    "price": 25,
+    "category": "Artesanais",
+    "image": "imgs/smashtriplo.png"
+  },
+  {
+    "id": "cheese_simples",
+    "name": "Cheese Simples",
+    "price": 14,
+    "category": "Artesanais",
+    "image": "imgs/cheese.webp"
+  },
+  {
+    "id": "cheese_duplo",
+    "name": "Cheese Duplo",
+    "price": 20,
+    "category": "Artesanais",
+    "image": "imgs/cheese.webp"
+  },
+  {
+    "id": "eggy_simples",
+    "name": "Eggy",
+    "price": 15,
+    "category": "Artesanais",
+    "image": "imgs/eggy.webp"
+  },
+
+  {
+    "id": "cremoso_simples",
+    "name": "Cremoso",
+    "price": 20,
+    "category": "Artesanais",
+    "image": "imgs/cc.webp"
+  },
+  {
+    "id": "cremoso_duplo",
+    "name": "Cremoso Duplo",
+    "price": 25,
+    "category": "Artesanais",
+    "image": "imgs/cc.webp"
+  },
+
+  {
+    "id": "ribbs_simples",
+    "name": "Ribbs Tradicional",
+    "price": 18,
+    "category": "Costela Bovina",
+    "image": "imgs/ribbstradi.webp"
+  },
+  {
+    "id": "ribbs_duplo",
+    "name": "Ribbs Duplo",
+    "price": 25,
+    "category": "Costela Bovina",
+    "image": "imgs/ribbsduplo.png"
+  },
+  {
+    "id": "ribbs_triplo",
+    "name": "Ribbs Triplo Bacon",
+    "price": 32,
+    "category": "Costela Bovina",
+    "image": "imgs/rtriplo.webp"
+  },
+
+  {
+    "id": "batata_p",
+    "name": "Porção Batata Pequena",
+    "price": 8,
+    "category": "Batata Frita",
+    "image": "imgs/batata.webp"
+  },
+  {
+    "id": "batata_m",
+    "name": "Porção Batata Média",
+    "price": 12,
+    "category": "Batata Frita",
+    "image": "imgs/batata.webp"
+  },
+  {
+    "id": "batata_g",
+    "name": "Batata G (Cheddar/Bacon)",
+    "price": 20,
+    "category": "Batata Frita",
+    "image": "imgs/batatag.webp"
+  },
+
+  {
+    "id": "bacon",
+    "name": "Bacon",
+    "price": 4,
+    "category": "Ingredientes Adicionais",
+    "image": "imgs/placeholder.webp"
+  },
+  {
+    "id": "carne_smash",
+    "name": "Carne Smash",
+    "price": 5,
+    "category": "Ingredientes Adicionais",
+    "image": "imgs/placeholder.webp"
+  },
+  {
+    "id": "carne_costela",
+    "name": "Carne Costela Bovina",
+    "price": 6,
+    "category": "Ingredientes Adicionais",
+    "image": "imgs/placeholder.webp"
+  },
+  {
+    "id": "ovo",
+    "name": "Ovo",
+    "price": 2,
+    "category": "Ingredientes Adicionais",
+    "image": "imgs/placeholder.webp"
+  },
+  {
+    "id": "cream_cheese",
+    "name": "Cream Cheese",
+    "price": 3,
+    "category": "Ingredientes Adicionais",
+    "image": "imgs/placeholder.webp"
+  },
+
+  {
+    "id": "antartica_lata",
+    "name": "Antártica Lata",
+    "price": 5,
+    "category": "Bebidas",
+    "image": "imgs/antartica.webp"
+  },
+  {
+    "id": "antartica_litro",
+    "name": "Antártica 1L",
+    "price": 8,
+    "category": "Bebidas",
+    "image": "imgs/antartica.webp"
+  },
+  {
+    "id": "coca_lata",
+    "name": "coca-Cola Lata",
+    "price": 6,
+    "category": "Bebidas",
+    "image": "imgs/coca.webp"
+  },
+  {
+    "id": "coca_litro",
+    "name": "Coca-Cola 1L",
+    "price": 9,
+    "category": "Bebidas",
+    "image": "imgs/coca.webp"
+  },
+
+  {
+    "id": "milk_ninho_300",
+    "name": "Milk Shake Ninho 300ml",
+    "price": 10,
+    "category": "Milk Shakes",
+    "image": "imgs/milks.webp"
+  },
+  {
+    "id": "milk_ninho_400",
+    "name": "Milk Shake Ninho 400ml",
+    "price": 12,
+    "category": "Milk Shakes",
+    "image": "imgs/milks.webp"
+  },
+  {
+    "id": "milk_ninho_oreo_300",
+    "name": "Milk Shake Ninho c/ Oreo 300ml",
+    "price": 12,
+    "category": "Milk Shakes",
+    "image": "imgs/milks.webp"
+  },
+  {
+    "id": "milk_ninho_oreo_400",
+    "name": "Milk Shake Ninho c/ Oreo 400ml",
+    "price": 14,
+    "category": "Milk Shakes",
+    "image": "imgs/milks.webp"
+  },
+  {
+    "id": "milk_abacaxi_300",
+    "name": "Milk Shake Delícia de Abacaxi 300ml",
+    "price": 10,
+    "category": "Milk Shakes",
+    "image": "imgs/milks.webp"
+  },
+  {
+    "id": "milk_abacaxi_400",
+    "name": "Milk Shake Delícia de Abacaxi 400ml",
+    "price": 12,
+    "category": "Milk Shakes",
+    "image": "imgs/milks.webp"
+  },
+  {
+    "id": "milk_morango_300",
+    "name": "Milk Shake Morango 300ml",
+    "price": 10,
+    "category": "Milk Shakes",
+    "image": "imgs/milks.webp"
+  },
+  {
+    "id": "milk_morango_400",
+    "name": "Milk Shake Morango 400ml",
+    "price": 12,
+    "category": "Milk Shakes",
+    "image": "imgs/milks.webp"
+  },
+  {
+    "id": "milk_pacoca_300",
+    "name": "Milk Shake Paçoca 300ml",
+    "price": 10,
+    "category": "Milk Shakes",
+    "image": "imgs/milks.webp"
+  },
+  {
+    "id": "milk_pacoca_400",
+    "name": "Milk Shake Paçoca 400ml",
+    "price": 12,
+    "category": "Milk Shakes",
+    "image": "imgs/milks.webp"
+  },
+  {
+    "id": "milk_ovomaltine_300",
+    "name": "Milk Shake Ovomaltine 300ml",
+    "price": 12,
+    "category": "Milk Shakes",
+    "image": "imgs/milks.webp"
+  },
+  {
+    "id": "milk_ovomaltine_400",
+    "name": "Milk Shake Ovomaltine 400ml",
+    "price": 14,
+    "category": "Milk Shakes",
+    "image": "imgs/milks.webp"
+  },
+
+  {
+    "id": "suco_caja",
+    "name": "Suco de Cajá 300ml",
+    "price": 5,
+    "category": "Sucos de Polpa 300ml",
+    "image": "imgs/suco_polpa.webp"
+  },
+  {
+    "id": "suco_graviola",
+    "name": "Suco de Graviola 300ml",
+    "price": 5,
+    "category": "Sucos de Polpa 300ml",
+    "image": "imgs/suco_polpa.webp"
+  },
+  {
+    "id": "suco_maracuja",
+    "name": "Suco de Maracujá 300ml",
+    "price": 5,
+    "category": "Sucos de Polpa 300ml",
+    "image": "imgs/suco_polpa.webp"
+  },
+  {
+    "id": "suco_morango",
+    "name": "Suco de Morango 300ml",
+    "price": 5,
+    "category": "Sucos de Polpa 300ml",
+    "image": "imgs/suco_polpa.webp"
+  },
+  {
+    "id": "suco_uva",
+    "name": "Suco de Uva 300ml",
+    "price": 5,
+    "category": "Sucos de Polpa 300ml",
+    "image": "imgs/suco_polpa.webp"
+  }
+]
